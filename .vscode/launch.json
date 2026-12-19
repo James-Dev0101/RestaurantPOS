@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Restaurant POS (Android tablet emulator)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "deviceId": "emulator-5554",
+      "toolArgs": ["--no-pub", "--dart-define-from-file=config.json"]
+    },
+    {
+      "name": "Restaurant POS (Supabase)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "toolArgs": ["--dart-define-from-file=config.json", "--web-port=7357"]
+    },
+    {
+      "name": "Restaurant POS (offline preview)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/preview.dart"
+    }
+  ]
+}
